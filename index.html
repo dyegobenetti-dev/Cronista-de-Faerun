@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cronista de Faerûn</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1d1714">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Cronista de Faerûn</h1><small>D&amp;D 3.5 · diário de sessões</small><span id="net" class="badge" hidden>sem internet</span></header>
+<main id="view"></main>
+<div id="mapHost" hidden></div>
+<nav>
+ <button data-tab="sessoes">Sessões</button>
+ <button data-tab="mapa">Mapa</button>
+ <button data-tab="mesa">Mesa</button>
+ <button data-tab="ajustes">Ajustes</button>
+</nav>
+<div id="toast" role="status"></div>
+<script src="leaflet.js"></script>
+<script src="map.js"></script>
+<script src="app.js"></script>
+<script src="sync.js"></script>
+</body>
+</html>

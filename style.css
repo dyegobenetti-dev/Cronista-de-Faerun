@@ -1,0 +1,43 @@
+:root{--bg:#1d1714;--card:#2a211c;--line:#4a3b30;--txt:#f1e6d6;--dim:#b7a58f;--ac:#c8993f;--red:#b8432f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.45 system-ui,sans-serif;padding:0 16px calc(84px + env(safe-area-inset-bottom))}
+header{padding:14px 0 6px}h1{font:700 22px Georgia,serif;margin:0;color:var(--ac)}small,.dim{color:var(--dim);font-size:13px}
+h2{font:700 19px Georgia,serif;margin:16px 0 8px}h3{font:700 16px Georgia,serif;margin:16px 0 6px;color:var(--ac)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin:8px 0;overflow-wrap:anywhere}
+button,.btn{font:inherit;background:var(--card);color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:10px 14px;cursor:pointer;display:inline-block}
+.primary{background:var(--ac);color:#1d1714;border-color:var(--ac);font-weight:700}
+.danger{background:var(--red);border-color:var(--red)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+input,select,textarea{width:100%;font:inherit;background:#15100e;color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:9px;margin:4px 0 8px}
+label{font-size:13px;color:var(--dim)}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#15100e;border-top:1px solid var(--line)}
+nav button{flex:1}nav button.on{border-color:var(--ac);color:var(--ac)}
+.rec{text-align:center}.clock{font:700 46px ui-monospace,monospace}
+.meter{height:10px;background:#15100e;border-radius:5px;overflow:hidden;margin:8px 0}.meter i{display:block;height:100%;width:0;background:var(--ac)}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:4px 0}.tabs button{white-space:nowrap;padding:7px 11px}.tabs .on{border-color:var(--ac);color:var(--ac)}
+.u{padding:6px 0;border-bottom:1px solid var(--line)}.who{background:none;border:0;padding:0;color:var(--ac);font-weight:700}
+#toast{position:fixed;left:16px;right:16px;bottom:90px;background:#000e;border:1px solid var(--ac);border-radius:10px;padding:10px;display:none;z-index:9}
+
+/* mapa */
+[hidden]{display:none!important}
+#mapHost{position:fixed;left:0;right:0;z-index:5;background:#15100e}
+#map{position:absolute;inset:0;background:#0e1a24}
+.hd{display:flex;gap:8px;justify-content:space-between;align-items:flex-start}.hd button{flex:none}
+.mbar{position:absolute;z-index:1100;top:8px;left:8px;right:8px;pointer-events:none}
+.mbar>*{pointer-events:auto}
+.mbar input{margin:0 0 6px;box-shadow:0 2px 8px #0008}
+.mbar .row button{padding:8px 12px;box-shadow:0 2px 8px #0008}
+.msres{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-top:6px;max-height:40vh;overflow:auto}
+.msres div{padding:10px;border-bottom:1px solid var(--line)}
+.mban{position:absolute;z-index:1150;left:8px;right:8px;bottom:12px;background:var(--card);border:1px solid var(--ac);border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:8px}
+.mnote{position:absolute;z-index:1050;left:8px;right:8px;top:110px;background:var(--card);border:1px solid var(--red);border-radius:10px;padding:10px}
+.sheet{position:absolute;z-index:1200;left:0;right:0;bottom:0;max-height:70%;overflow:auto;background:var(--bg);border-top:2px solid var(--ac);border-radius:14px 14px 0 0;padding:12px 16px 20px;box-shadow:0 -6px 20px #000a}
+.leaflet-top.leaflet-right{margin-top:96px}
+.pin{width:30px;height:30px;border-radius:50%;border:2px solid #fff;color:#fff;font:700 11px/26px system-ui,sans-serif;text-align:center;text-shadow:0 0 3px #000;box-shadow:0 1px 5px #000a}
+.pin.nv{border-style:dashed;opacity:.85}.pin.done{filter:grayscale(.8);opacity:.6}
+.ptip{background:#000b;color:#fff;border:0;box-shadow:none;font-size:12px;padding:2px 6px}
+.ptip:before{display:none}
+#map.nolabels .ptip{display:none}
+.chk{display:flex;align-items:center;gap:8px;margin:6px 0;color:var(--txt);font-size:15px}
+.chk input{width:auto;margin:0}.sw{width:14px;height:14px;border-radius:50%;border:1px solid #000;display:inline-block}
+.badge{margin-left:8px;padding:2px 8px;border-radius:10px;background:#7a2e1f;color:#fff;font-size:12px}
